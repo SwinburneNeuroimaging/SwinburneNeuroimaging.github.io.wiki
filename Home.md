@@ -1,4 +1,4 @@
-# Welcome to the SwinburneNeuroimaging wiki
+# Welcome to the Swinburne Neuroimaging wiki
 
 Please select from the topics below to find the help you need
 
