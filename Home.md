@@ -8,7 +8,7 @@ Please select from the topics below to find the help you need
 * MEG data acquisition
 * MRI data acquisition
 * Stimulus Presentation
-* Neurodesk Analysis
+* [NeuroDesktop Analysis](neurodesktop)
 * OzStar Analysis
 * Publications
 
