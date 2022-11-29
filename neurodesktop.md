@@ -6,6 +6,6 @@ Swinburne Neuroimaging is a partner in creating the NeuroDesktop analysis platfo
 * Using Neurodesktop on a virtual workstation on the ARDC Nectar Research Cloud
 * Using the ARDC's Virtual Desktop Service
 
-## Downloading and installing NeuroDesktop onto their own computer or workstation
+### Downloading and installing NeuroDesktop onto your own computer or workstation
 Complete instructions for running NeuroDesktop on your own workstation can be found [here](https://www.neurodesk.org/). 
 
