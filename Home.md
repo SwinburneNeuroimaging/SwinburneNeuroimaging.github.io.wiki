@@ -2,7 +2,7 @@
 
 Please select from the topics below to find the help you need
 
-[* Access to Swinburne Neuroimaging facilities](Swinburne-Access)
+* [Access to Swinburne Neuroimaging facilities](Swinburne-Access)
 * Access to OzStar computing
 * Research Ethics
 * MEG data acquisition
