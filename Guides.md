@@ -1,7 +1,7 @@
 **YouTube channels**
 
 
-* [General imaging including MRtrix - Andrew Jahn](https://www.youtube.com/@AndrewJahn)
+* [General imaging including MRtrix - Andrew Jahn - Recommended!](https://www.youtube.com/@AndrewJahn)
 
 * [ACCS - ImagingTools](https://www.youtube.com/@imagingtools2024)
 
@@ -13,28 +13,28 @@
 
 * [DIPY - Diffusion Imaging in Python](https://www.youtube.com/@DiffusionImaginginPython)
 
-[Freesurfer](https://www.youtube.com/channel/UCruQerP8aa-gYttXkAcyveA)
+* [Freesurfer](https://www.youtube.com/channel/UCruQerP8aa-gYttXkAcyveA)
 
-[FSL Course](https://www.youtube.com/@FSLCourse/featured)
+* [FSL Course](https://www.youtube.com/@FSLCourse/featured)
 
-[ISMRM-ISMRT](https://www.youtube.com/@ISMRM-SMRT/featured)
+* [ISMRM-ISMRT](https://www.youtube.com/@ISMRM-SMRT/featured)
 
-[Microscopy Australia](https://www.youtube.com/c/MicroscopyAustralia)
+* [Microscopy Australia](https://www.youtube.com/c/MicroscopyAustralia)
 
-[MRI Together - ESMRMB - Also broadcast live!](https://www.youtube.com/@esmrmb3725)
+* [MRI Together - ESMRMB - Also broadcast live!](https://www.youtube.com/@esmrmb3725)
 
-[Neuroimaging Research Methods](https://www.youtube.com/@neuroimagingresearchmethods/featured)
+* [Neuroimaging Research Methods](https://www.youtube.com/@neuroimagingresearchmethods/featured)
 
-[OHBM - Organization for Human Brain Mapping](https://www.youtube.com/@OHBM/featured)
+* [OHBM - Organization for Human Brain Mapping](https://www.youtube.com/@OHBM/featured)
 
-[OHBM Australia](https://www.youtube.com/@ohbmaustralia8015)
+* [OHBM Australia](https://www.youtube.com/@ohbmaustralia8015)
 
-[OHBM BrainHack - OpenScienceSIG](https://www.youtube.com/channel/UChvSitFvqGDeA1y7MJs4CGQ/videos?view=57)
+* [OHBM BrainHack - OpenScienceSIG](https://www.youtube.com/channel/UChvSitFvqGDeA1y7MJs4CGQ/videos?view=57)
 
-[Radiology Channel](https://www.youtube.com/@RadiologyChannel)
+* [Radiology Channel](https://www.youtube.com/@RadiologyChannel)
 
-[SfN - Society for Neuroscience](https://www.youtube.com/user/sfnvideo)
+* [SfN - Society for Neuroscience](https://www.youtube.com/user/sfnvideo)
 
-[Stats - mumfordbrainstats](https://www.youtube.com/channel/UCZ7gF0zm35FwrFpDND6DWeA)
+* [Stats - mumfordbrainstats](https://www.youtube.com/channel/UCZ7gF0zm35FwrFpDND6DWeA)
 
 
