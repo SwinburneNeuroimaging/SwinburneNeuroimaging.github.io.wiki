@@ -11,5 +11,5 @@ Please select from the topics below to find the help you need
 * [NeuroDesktop Analysis](neurodesktop)
 * OzStar Analysis
 * Publications
-* Guides
+* [Guides]
 
