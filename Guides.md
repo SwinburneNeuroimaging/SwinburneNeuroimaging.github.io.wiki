@@ -13,4 +13,14 @@
 
 * [DIPY - Diffusion Imaging in Python](https://www.youtube.com/@DiffusionImaginginPython)
 
+[Freesurfer](https://www.youtube.com/channel/UCruQerP8aa-gYttXkAcyveA)
+
+[FSL Course](https://www.youtube.com/@FSLCourse/featured)
+
+[ISMRM-ISMRT](https://www.youtube.com/@ISMRM-SMRT/featured)
+
+[Microscopy Australia](https://www.youtube.com/c/MicroscopyAustralia)
+
+[MRI Together - ESMRMB - Also broadcast live!](https://www.youtube.com/@esmrmb3725)
+
 
