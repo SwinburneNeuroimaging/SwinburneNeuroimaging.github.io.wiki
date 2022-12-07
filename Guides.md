@@ -11,6 +11,6 @@ YouTube channels
 
 [BIDS - Brain Imaging Data Structure](https://www.youtube.com/@brainimagingdatastructure6721)
 
-[DIPY - Diffusion Imaging in Python - YouTube](https://www.youtube.com/@DiffusionImaginginPython)
+[DIPY - Diffusion Imaging in Python](https://www.youtube.com/@DiffusionImaginginPython)
 
 
