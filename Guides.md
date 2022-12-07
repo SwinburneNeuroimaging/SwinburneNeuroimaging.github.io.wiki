@@ -23,4 +23,18 @@
 
 [MRI Together - ESMRMB - Also broadcast live!](https://www.youtube.com/@esmrmb3725)
 
+[Neuroimaging Research Methods](https://www.youtube.com/@neuroimagingresearchmethods/featured)
+
+[OHBM - Organization for Human Brain Mapping](https://www.youtube.com/@OHBM/featured)
+
+[OHBM Australia](https://www.youtube.com/@ohbmaustralia8015)
+
+[OHBM BrainHack - OpenScienceSIG](https://www.youtube.com/channel/UChvSitFvqGDeA1y7MJs4CGQ/videos?view=57)
+
+[Radiology Channel](https://www.youtube.com/@RadiologyChannel)
+
+[SfN - Society for Neuroscience](https://www.youtube.com/user/sfnvideo)
+
+[Stats - mumfordbrainstats](https://www.youtube.com/channel/UCZ7gF0zm35FwrFpDND6DWeA)
+
 
