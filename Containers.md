@@ -4,7 +4,7 @@
 
 _Set up your environment_
 
-1. Work on a machine where you have admin privileges via the sudo command (e.g., ARDC Virtual Desktop)
+1. Work on a machine where you have admin privileges via the sudo command (e.g., ARDC Virtual Desktop). Unfortunately, modified containers does not work on OzStar likely due to security concerns.
 
 2. If you are working on an old machine which still has singularity installed, run:
 
