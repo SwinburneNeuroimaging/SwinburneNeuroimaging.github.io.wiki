@@ -1,4 +1,4 @@
-**How to run an apptainer container in a writeable mode**
+**How to modify an Apptainer container without rebuilding it**
 
 ***
 
@@ -32,6 +32,6 @@ Shifting back to normal privileges is required for graphics to work well. This i
 
 1. Run the container again in normal privileges but using the overlay that contains the changes. Also, attach the root user home directory in case some configuration files were saved there when modifying the container
 
-`singularity shell -B/root --overlay /tmp/overlay.img CONTAINERFILE`
+     `singularity shell -B/root --overlay /tmp/overlay.img CONTAINERFILE`
 
-2. Execute the required application
+2. Run the
