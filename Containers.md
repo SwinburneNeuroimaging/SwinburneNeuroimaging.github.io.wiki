@@ -10,6 +10,12 @@ _Set up your environment_
 
     `alias apptainer='singularity'`
 
+    `APPTAINERPATH=$(which singularity)`
+
+   otherwise, run:
+
+    `APPTAINERPATH=$(which apptainer)`
+
 ***
 
 _Modify the container using root privileges_
@@ -20,11 +26,7 @@ Root privileges are necessary to alter an Apptainer container
 
     `apptainer overlay create --size 1024 /tmp/overlay.img`
 
-2. Saves the full path to the apptainer command in a variable. This is required because apptainer might not be in the search path of the root user.
-
-    `APPTAINERPATH=$(which apptainer)`
-
-3. Run the Apptainer container CONTAINERFILE with sudo and specifying the overlay.
+2. Run the Apptainer container CONTAINERFILE with sudo and specifying the overlay. Use the APPTAINERPATH variable as apptainer might not be in the search path of the root user. 
 
     `sudo ${APPTAINERPATH} shell --overlay /tmp/overlay.img CONTAINERFILE`
 
