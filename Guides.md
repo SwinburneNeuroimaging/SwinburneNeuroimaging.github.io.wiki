@@ -1,6 +1,6 @@
 **YouTube channels and playlists - Neuroimaging**
 
-* [General imaging including MRtrix - Andrew Jahn - Recommended!](https://www.youtube.com/@AndrewJahn)
+* [General imaging - Andrew Jahn - Recommended!](https://www.youtube.com/@AndrewJahn)
 
 * [AnatomyZone](https://www.youtube.com/user/TheAnatomyZone)
 
@@ -35,6 +35,8 @@
 * [Freesurfer](https://www.youtube.com/channel/UCruQerP8aa-gYttXkAcyveA)
 
 * [FSL Course](https://www.youtube.com/@FSLCourse/featured)
+
+* [Includes MRtrix videos - Andrew Jahn](https://www.youtube.com/@AndrewJahn)
 
 **YouTube channels and playlists - Informatics**
 
