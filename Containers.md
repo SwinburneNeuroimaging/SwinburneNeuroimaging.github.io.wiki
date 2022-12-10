@@ -4,7 +4,7 @@
 
 _Set up your environment_
 
-1. Work on a machine where you have root privileges (e.g., ARDC Virtual Desktop)
+1. Work on a machine where you have root privileges (e.g., ARDC Virtual Desktop), but login with your normal unprivileged user
 
 2. If you are working on an old machine which still has singularity installed, run:
 
