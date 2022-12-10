@@ -34,4 +34,4 @@ Shifting back to normal privileges is required for graphics to work well. This i
 
      `singularity shell -B/root --overlay /tmp/overlay.img CONTAINERFILE`
 
-2. Run the
+2. Run the required commands. Remember that some configuration files might be under /root rather than under your home directory.
