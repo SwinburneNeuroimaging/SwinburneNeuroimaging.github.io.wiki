@@ -4,7 +4,11 @@
 
 _Set up your environment_
 
-Work on a machine where you have root privileges (e.g., ARDC Virtual Desktop)
+1. Work on a machine where you have root privileges (e.g., ARDC Virtual Desktop)
+
+2. If you are working on an old machine which still has singularity installed, run:
+
+    `alias apptainer='singularity'`
 
 ***
 
@@ -16,13 +20,17 @@ Root privileges are necessary to alter an Apptainer container
 
     `apptainer overlay create --size 1024 /tmp/overlay.img`
 
-2. Run the Apptainer container CONTAINERFILE with sudo and specifying the overlay
+2. Saves the full path to the apptainer command in a variable. This is required because apptainer might not be in the search path of the root user.
 
-    `sudo apptainer shell --overlay /tmp/overlay.img CONTAINERFILE`
+    `APPTAINERPATH=$(which apptainer)`
 
-3. Make the required changes in the container. They will be persistent as long as you re-run the container with the overlay file
+3. Run the Apptainer container CONTAINERFILE with sudo and specifying the overlay.
 
-4. Quit the container
+    `sudo ${APPTAINERPATH} shell --overlay /tmp/overlay.img CONTAINERFILE`
+
+4. Make the required changes in the container. They will be persistent as long as you re-run the container with the overlay file
+
+5. Quit the container
 
 ***
 
