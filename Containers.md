@@ -4,7 +4,7 @@
 
 _Set up your environment_
 
-1. You will need  a machine where you have admin privileges via the sudo command (e.g., ARDC Virtual Desktop). Unfortunately, I am not sure whether the modified container can be run on other machines where you do not have admin privileges (it did not work on OzStar).
+1. You will need  a machine where you have admin privileges via the sudo command (e.g., ARDC Virtual Desktop). Unfortunately, I am not sure whether the modified container can be then run on other machines where you do not have admin privileges (it did not work on OzStar).
 
 2. If you are working on an old machine which still has singularity installed, run:
 
