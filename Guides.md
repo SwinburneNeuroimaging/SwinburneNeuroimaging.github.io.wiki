@@ -1,6 +1,6 @@
 **YouTube channels and playlists - Neuroimaging**
 
-* [General imaging divided into playlists - Andrew Jahn - Recommended!](https://www.youtube.com/@AndrewJahn/playlists)
+* [General imaging (divided into playlists) - Andrew Jahn - Recommended!](https://www.youtube.com/@AndrewJahn/playlists)
 
 * [AnatomyZone](https://www.youtube.com/user/TheAnatomyZone)
 
