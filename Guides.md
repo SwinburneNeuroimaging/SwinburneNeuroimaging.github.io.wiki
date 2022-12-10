@@ -36,7 +36,7 @@
 
 * [FSL Course](https://www.youtube.com/@FSLCourse/featured)
 
-* [Includes MRtrix videos - Andrew Jahn](https://www.youtube.com/@AndrewJahn)
+* [MRtrix - from Andrew Jahn channel](https://www.youtube.com/watch?v=A9j9gbSwU2k&list=PLIQIswOrUH68Zi9SVDAdcUExpq2i6A2eD)
 
 **YouTube channels and playlists - Informatics**
 
