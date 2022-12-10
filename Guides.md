@@ -2,17 +2,7 @@
 
 * [General imaging including MRtrix - Andrew Jahn - Recommended!](https://www.youtube.com/@AndrewJahn)
 
-* [ACCS - ImagingTools](https://www.youtube.com/@imagingtools2024)
-
 * [AnatomyZone](https://www.youtube.com/user/TheAnatomyZone)
-
-* [BIDS - Brain Imaging Data Structure](https://www.youtube.com/@brainimagingdatastructure6721)
-
-* [DIPY - Diffusion Imaging in Python](https://www.youtube.com/@DiffusionImaginginPython)
-
-* [Freesurfer](https://www.youtube.com/channel/UCruQerP8aa-gYttXkAcyveA)
-
-* [FSL Course](https://www.youtube.com/@FSLCourse/featured)
 
 * [ISMRM-ISMRT](https://www.youtube.com/@ISMRM-SMRT/featured)
 
@@ -33,6 +23,18 @@
 * [SfN - Society for Neuroscience](https://www.youtube.com/user/sfnvideo)
 
 * [Stats - mumfordbrainstats](https://www.youtube.com/channel/UCZ7gF0zm35FwrFpDND6DWeA)
+
+**YouTube channels and playlists - Neuroimaging Tools**
+
+* [ACCS - ImagingTools](https://www.youtube.com/@imagingtools2024)
+
+* [BIDS - Brain Imaging Data Structure](https://www.youtube.com/@brainimagingdatastructure6721)
+
+* [DIPY - Diffusion Imaging in Python](https://www.youtube.com/@DiffusionImaginginPython)
+
+* [Freesurfer](https://www.youtube.com/channel/UCruQerP8aa-gYttXkAcyveA)
+
+* [FSL Course](https://www.youtube.com/@FSLCourse/featured)
 
 **YouTube channels and playlists - Informatics**
 
