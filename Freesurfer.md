@@ -1,5 +1,5 @@
 ### How do I know what each file in the output of Freesurfer contains?
-Refer to https://surfer.nmr.mgh.harvard.edu/fswiki/ReconAllOutputFiles#A.2Fmri.2Forig
+Refer to https://surfer.nmr.mgh.harvard.edu/fswiki/ReconAllOutputFiles
 
 ### How to locate the T1 that was used for the parcellation?
 
