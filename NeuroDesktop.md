@@ -3,8 +3,8 @@
 Swinburne Neuroimaging is a partner in creating the NeuroDesktop analysis platform, an extendible, portable, easy to use desktop environment for cognitive neuroscience data analysis. Researchers can access and use NeuroDesktop in a few different ways:
 
 * Downloading and installing NeuroDesktop onto their own computer or workstation
-* Using Neurodesktop on a virtual workstation on the ARDC Nectar Research Cloud
 * Using the ARDC's Virtual Desktop Service
+* Using Neurodesktop on a virtual workstation on the ARDC Nectar Research Cloud
 * Connecting to the OzStar supercomputer from NeuroDesktop
 
 ### Downloading and installing NeuroDesktop onto your own computer or workstation
@@ -23,11 +23,6 @@ Copy and paste the below into the terminal window, and press ENTER (notice the 2
 cd; curl -o connect_ozstar_user.sh \
 https://raw.githubusercontent.com/SwinburneNeuroimaging/swinburne_tools/main/connect_ozstar_user.sh
 
-To copy and paste into the terminal in Neurodesktop, follow the instructions at the top of the page here: https://www.neurodesk.org/docs/neurodesktop/troubleshooting/#i-fixed-my-internet-browser-clipboard-but-copy-or-paste-still-do-not-work-in-the-terminal
-If it still doesn't work, follow the instructions here for Firefox or Chrome:
-https://www.neurodesk.org/docs/neurodesktop/troubleshooting/#copying-text-from-my-host-computer-and-pasting-it-inside-neurodesktop-doesnt-work-in-firefox
- 
- 
 In the terminal window, type the following, and press ENTER (replacing XXX with your ozstar username):
 
 cd; source connect_ozstar_user.sh XXX
