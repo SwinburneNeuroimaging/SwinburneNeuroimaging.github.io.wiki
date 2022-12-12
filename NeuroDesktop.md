@@ -16,9 +16,11 @@ How to set up an ARDC Virtual Desktop and use Neurodesktop on it
 Follow the instructions here to start a Neurodesktop desktop: https://www.neurodesk.org/docs/neurodesktop/getting-started/nectar/
 (it is recommended to start the desktop on the Monash NECTAR zone; from out experience, it allows for a stable connection when connecting to OzStar)
 
-### Connecting to OzStar
+### Connecting to OzStar from NeuroDesktop
 
-Copy and paste the below into the terminal window, and press ENTER (notice the 2 rows should be copied together rather than one by one):
+Open a new terminal window.
+
+Copy and paste the following into the terminal window, and press ENTER (notice the 2 rows should be copied together rather than one by one):
 
 cd; curl -o connect_ozstar_user.sh \
 https://raw.githubusercontent.com/SwinburneNeuroimaging/swinburne_tools/main/connect_ozstar_user.sh
