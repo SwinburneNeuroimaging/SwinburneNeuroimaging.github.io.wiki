@@ -8,10 +8,10 @@ A more elaborate presentation by Remi Gau
 
 https://www.youtube.com/watch?v=m7vEHGpqQIw
 
-The cookbook that accompany the above presentation:
+The step-by-step guide that accompanies the above presentation
 
 https://remi-gau.github.io/bids_cookbook/
 
-More resources may be found on the BIDS YouTube channel: 
+More resources may be found on the BIDS YouTube channel
 
 https://www.youtube.com/@brainimagingdatastructure6721/playlists
