@@ -22,7 +22,7 @@ Open a new terminal window.
 
 Copy and paste the following into the terminal window, and press ENTER (notice the 2 rows should be copied together rather than one by one):
 
-cd; curl -o connect_ozstar_user.sh \
+cd; curl -o connect_ozstar_user.sh \\
 https://raw.githubusercontent.com/SwinburneNeuroimaging/swinburne_tools/main/connect_ozstar_user.sh
 
 In the terminal window, type the following, and press ENTER (replacing XXX with your ozstar username):
