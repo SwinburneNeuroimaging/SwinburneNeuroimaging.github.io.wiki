@@ -11,5 +11,5 @@ Please select from the topics below to find the help you need
 * [NeuroDesktop Analysis](neurodesktop)
 * OzStar Analysis
 * Publications
-* [Testing](testing)
+* [Testing](https://community.mrtrix.org/t/registration-using-transformations-generated-from-other-packages/2259)
 
