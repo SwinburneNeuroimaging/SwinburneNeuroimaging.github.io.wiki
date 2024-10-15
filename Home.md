@@ -9,7 +9,7 @@ Please select from the topics below to find the help you need
 * MRI data acquisition
 * Stimulus Presentation
 * [NeuroDesktop Analysis](neurodesktop)
-* [OzStar Analysis](OzStar Analysis)
+* [OzStar Analysis](ozstar-analysis)
 * Publications
 * [Testing](https://community.mrtrix.org/t/registration-using-transformations-generated-from-other-packages/2259)
 
