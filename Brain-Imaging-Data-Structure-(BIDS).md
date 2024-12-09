@@ -1,3 +1,11 @@
+### The Brain Imaging Data Structure 
+
+https://bids.neuroimaging.io/
+
+At Swinburne Neuroimaging we seek to convert our raw MRI, MEG and EEG to BIDS format.
+
+We have templates to help users get data from their projects in our facility into BIDS format to facilitate standardised analyses and data sharing. 
+
 ### How to manually prepare a BIDS structure
 
 A quick video guide
