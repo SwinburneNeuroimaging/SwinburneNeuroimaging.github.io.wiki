@@ -4,7 +4,7 @@ https://bids.neuroimaging.io/
 
 At Swinburne Neuroimaging we seek to convert our raw MRI, MEG and EEG to BIDS format.
 
-We have templates to help users get data from their projects in our facility into BIDS format to facilitate standardised analyses and data sharing. 
+We have templates to help users get data from their projects in our facility into BIDS format to facilitate standardised analyses and data sharing (please reach out to neuroinformatics@swin.edu.au). 
 
 For converting raw DICOM data from our MRI, we use [dcm2bids](https://unfmontreal.github.io/Dcm2Bids/)
 
