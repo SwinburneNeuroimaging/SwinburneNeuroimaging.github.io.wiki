@@ -6,7 +6,11 @@ At Swinburne Neuroimaging we seek to convert our raw MRI, MEG and EEG to BIDS fo
 
 We have templates to help users get data from their projects in our facility into BIDS format to facilitate standardised analyses and data sharing. 
 
-### How to manually prepare a BIDS structure
+For converting raw DICOM data from our MRI, we use [dcm2bids](https://unfmontreal.github.io/Dcm2Bids/)
+
+For converting raw MEG data, we use [mne-bids](https://mne.tools/mne-bids/stable/index.html) 
+
+### Other resources: How to manually prepare a BIDS structure
 
 A quick video guide
 
