@@ -41,7 +41,7 @@ or
 Notes: ozstar.swin.edu.au and nt.swin.edu.au are the same for accessing data and computing resources on OzSTAR/NT.
 
 Once login, you are able to look at your home folder
-> cd ~ 
+> cd ~/
 
 and project folders 
 > cd /fred/ozXXX
