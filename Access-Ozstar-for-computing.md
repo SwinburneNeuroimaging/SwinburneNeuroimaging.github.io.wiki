@@ -1,4 +1,6 @@
-# Access OzSTAR/NT Via command line  (Windows, MacOS and Linux)
+If your study requires supercomputing resources for data analysis, such as running analysis using mne-python, fMRIPrep pipelines, then the following might be helpful 
+
+# Access OzSTAR/NT Via command line  (MacOS, Linux and Windows)
 
 MacOS and Linux both have their build-in applications (Terminal for MacOS, Console for Linux) for command line.
 
