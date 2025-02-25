@@ -1,6 +1,6 @@
 # Information about OzSTAR
 
-### OzSTAR homepage,
+### OzSTAR homepage
 https://supercomputing.swin.edu.au
 
 ### About OzSTAR
