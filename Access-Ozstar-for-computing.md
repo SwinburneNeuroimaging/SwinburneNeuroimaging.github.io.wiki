@@ -28,7 +28,15 @@ MacOS and Linux both have their build-in applications (Terminal for MacOS, Conso
 ![Tilda-Terminal-for-Linux](https://github.com/user-attachments/assets/e8a03336-cdb9-4367-b36e-5ef94316a6b6)
 
 ### Windows Powershell
+<img width="1010" alt="Screenshot 2025-02-25 at 3 36 20 pm" src="https://github.com/user-attachments/assets/326d9903-e362-488b-8f3b-201f5345d5ce" />
 
+To access Powershell on a Windows system,
+
+https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.5
+
+WindTerm as a cross platform command line client is recommended. To download WindTerm,
+
+https://github.com/kingToolbox/WindTerm
 
 After opening command line client (Terminal or Console), ssh can be used to login, for example,
 
