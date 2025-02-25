@@ -4,7 +4,7 @@ MacOS and Linux both have their build-in applications (Terminal for MacOS, Conso
 
 ### MacOS terminal:
 
-###Linux Console:
+### Linux Console:
 ![Tilda-Terminal-for-Linux](https://github.com/user-attachments/assets/e8a03336-cdb9-4367-b36e-5ef94316a6b6)
 
 After opening command line client (Terminal or Console), ssh can be used to login, for example,
