@@ -35,4 +35,8 @@ or
 
 Notes: ozstar.swin.edu.au and nt.swin.edu.au are the same for accessing data and computing resources on OzSTAR/NT.
 
+Once login, you are able to look at your home folder (~/) and project folders under (/fred/ozXXX).
 
+To submit and manage your computing jobs, please see the document below.
+
+[How to submit jobs to OzStar.pdf](https://github.com/user-attachments/files/17374190/How.to.submit.jobs.to.OzStar.pdf)
