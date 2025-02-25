@@ -27,16 +27,22 @@ MacOS and Linux both have their build-in applications (Terminal for MacOS, Conso
 ### Linux Console:
 ![Tilda-Terminal-for-Linux](https://github.com/user-attachments/assets/e8a03336-cdb9-4367-b36e-5ef94316a6b6)
 
+### Windows Powershell
+
+
 After opening command line client (Terminal or Console), ssh can be used to login, for example,
 
 > ssh USERNAME@ozstar.swin.edu.au
+
 or
+
 > ssh USERNAME@nt.swin.edu.au
 
 Notes: ozstar.swin.edu.au and nt.swin.edu.au are the same for accessing data and computing resources on OzSTAR/NT.
 
 Once login, you are able to look at your home folder (~/) and project folders under (/fred/ozXXX).
 
+## Submit a computing job to OzSTAR/NT
 To submit and manage your computing jobs, please see the document below.
 
 [How to submit jobs to OzStar.pdf](https://github.com/user-attachments/files/17374190/How.to.submit.jobs.to.OzStar.pdf)
