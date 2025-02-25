@@ -30,13 +30,22 @@ MacOS and Linux both have their build-in applications (Terminal for MacOS, Conso
 ### Windows Powershell
 <img width="1010" alt="Screenshot 2025-02-25 at 3 36 20 pm" src="https://github.com/user-attachments/assets/326d9903-e362-488b-8f3b-201f5345d5ce" />
 
-To access Powershell on a Windows system,
+About PowerShell on a Windows system,
 
-https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.5
+https://learn.microsoft.com/en-us/powershell/
 
-WindTerm as a cross platform command line client is recommended. To download WindTerm,
+To download and install PowerShell on a Windows system,
+
+https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell
+
+Moreover, WindTerm as a cross-platform command line client is recommended. To download WindTerm,
 
 https://github.com/kingToolbox/WindTerm
+
+WindTerm for access OzSTAR via ssh
+
+<img width="1695" alt="Screenshot 2025-02-25 at 3 39 37 pm" src="https://github.com/user-attachments/assets/d375e305-4a0f-418c-9cf6-c17d63c90969" />
+
 
 After opening command line client (Terminal or Console), ssh can be used to login, for example,
 
