@@ -2,11 +2,22 @@
 
 ### OzSTAR homepage,
 https://supercomputing.swin.edu.au
-### Documents, including user documents,for OzSTAR,
+
+### About OzSTAR
+https://supercomputing.swin.edu.au/ozstar
+
+### About Ngarrgu Tindebeek (NT)
+https://supercomputing.swin.edu.au/ngarrgu-tindebeek
+
+### Documents, including user documents,for OzSTAR/NT,
 https://supercomputing.swin.edu.au/docs/
 
+### OzSTAR/NT account portal
+https://supercomputing.swin.edu.au/account-management/login
 
-## Via command line  (Windows, MacOS and Linux)
+From the link above, you can apply for an account, create or join a project for data access or computing.
+
+# Access OzSTAR/NT Via command line  (Windows, MacOS and Linux)
 
 MacOS and Linux both have their build-in applications (Terminal for MacOS, Console for Linux) for command line.
 
@@ -22,6 +33,6 @@ After opening command line client (Terminal or Console), ssh can be used to logi
 or
 > ssh USERNAME@nt.swin.edu.au
 
-Notes: ozstar.swin.edu.au and nt.swin.edu.au are the same for access data and computing resources on OzSTAR/NT.
+Notes: ozstar.swin.edu.au and nt.swin.edu.au are the same for accessing data and computing resources on OzSTAR/NT.
 
 
