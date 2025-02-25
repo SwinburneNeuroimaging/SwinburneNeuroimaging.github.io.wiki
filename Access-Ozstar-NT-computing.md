@@ -9,8 +9,8 @@ MacOS and Linux both have their build-in applications (Terminal for MacOS, Conso
 
 After opening command line client (Terminal or Console), ssh can be used to login, for example,
 
-> ssh neuro@ozstar.swin.edu.au
-
+> ssh USERNAME@ozstar.swin.edu.au
 or
+> ssh USERNAME@nt.swin.edu.au
 
-> ssh neuro@nt.swin.edu.au
+Notes: ozstar.swin.edu.au and nt.swin.edu.au are the same.
