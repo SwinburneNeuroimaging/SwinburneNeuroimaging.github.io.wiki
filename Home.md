@@ -8,7 +8,7 @@ Please select from the topics below to find the help you need
 * MEG data acquisition
 * MRI data acquisition
 * Stimulus Presentation
-* [Creating a virtual machine and connecting to ozstar](Creating a virtual machine and connecting to ozstar)
+* [Creating a virtual machine and connecting to ozstar](Creating-a-virtual-machine-and-connecting-to-ozstar)
 * [MEG analysis](MEG-Analysis)
 * [NeuroDesktop Analysis](neurodesktop)
 * [OzStar Analysis](ozstar-analysis)
