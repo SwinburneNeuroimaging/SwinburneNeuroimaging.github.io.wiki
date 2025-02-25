@@ -1,22 +1,3 @@
-# Information about OzSTAR
-
-### OzSTAR homepage
-https://supercomputing.swin.edu.au
-
-### About OzSTAR
-https://supercomputing.swin.edu.au/ozstar
-
-### About Ngarrgu Tindebeek (NT)
-https://supercomputing.swin.edu.au/ngarrgu-tindebeek
-
-### Documents, including user documents,for OzSTAR/NT,
-https://supercomputing.swin.edu.au/docs/
-
-### OzSTAR/NT account portal
-https://supercomputing.swin.edu.au/account-management/login
-
-From the link above, you can apply for an account, create or join a project for data access or computing.
-
 # Access OzSTAR/NT Via command line  (Windows, MacOS and Linux)
 
 MacOS and Linux both have their build-in applications (Terminal for MacOS, Console for Linux) for command line.
@@ -67,3 +48,24 @@ and project folders
 To submit and manage your computing jobs, please see the document below.
 
 [How to submit jobs to OzStar.pdf](https://github.com/user-attachments/files/17374190/How.to.submit.jobs.to.OzStar.pdf)
+
+
+
+# Information about OzSTAR
+
+### OzSTAR homepage
+https://supercomputing.swin.edu.au
+
+### About OzSTAR
+https://supercomputing.swin.edu.au/ozstar
+
+### About Ngarrgu Tindebeek (NT)
+https://supercomputing.swin.edu.au/ngarrgu-tindebeek
+
+### Documents, including user documents,for OzSTAR/NT,
+https://supercomputing.swin.edu.au/docs/
+
+### OzSTAR/NT account portal
+https://supercomputing.swin.edu.au/account-management/login
+
+From the link above, you can apply for an account, create or join a project for data access or computing.
