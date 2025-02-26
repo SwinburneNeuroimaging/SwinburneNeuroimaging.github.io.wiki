@@ -46,3 +46,7 @@ NOTE: Most channels below have the videos divided into playlists for easy naviga
 
 * [ARDC Nectar Research Cloud](https://www.youtube.com/playlist?list=PLG25fMbdLRa7-ExYyf0b8yGsLzvJr2j6u)
 
+**Getting started with the command line**
+* [A brief introduction to the Unix command-line](https://command-line-tutorial.readthedocs.io/index.html)
+
+
