@@ -50,5 +50,5 @@ NOTE: Most channels below have the videos divided into playlists for easy naviga
 * [A brief introduction to the Unix command-line](https://command-line-tutorial.readthedocs.io/index.html)
 
 **Good Practice Guidelines**
-* [Roth, et al. Ten principles for reliable, efficient, and adaptable coding in psychology and cognitive neuroscience] (https://doi.org/10.1038/s44271-025-00236-3)
+* [Roth, et al. Ten principles for reliable, efficient, and adaptable coding in psychology and cognitive neuroscience ](https://doi.org/10.1038/s44271-025-00236-3)
 
