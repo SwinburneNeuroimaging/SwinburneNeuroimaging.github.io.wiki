@@ -41,7 +41,7 @@ If 'SUCCESS!' is not printed after you type the password, it indicates one of tw
   2) The password entered was incorrect. Please double-check your password.
 Notice that three consecutive wrong passwords will block access to OzStar for 24 hours. When trying to connect, OzStar will display the error message "read: Connection reset by peer"
 If you must gain access urgently, please contact OzStar support (hpc-support@swin.edu.au) with your username, and notify them you are blocked.
-For further assistance, you may also contact Swinburne Neuroimaging informatics fellow (ocivier@swin.edu.au)
+For further assistance, you may also contact Swinburne Neuroimaging informatics fellow (neuroinformatics@swin.edu.au)
 
 
 
