@@ -1,3 +1,20 @@
+** Containers on Ozstar **
+
+Container location on Ozstar: 
+/dagg/public/neuro/containers
+
+Containers can be run using Apptainer.
+
+** Neurocommand **
+
+Startup script for Neurocommand: /dagg/public/neuro/startup_neurocommand.sh
+
+Initialise Neurocommand
+> source /dagg/public/neuro/startup_neurocommand.sh
+
+Load modules, for example. fmriprep
+> ml fmriprep
+
 **How to modify an Apptainer container without rebuilding it**
 
 ***
@@ -45,3 +62,8 @@ Shifting back to normal privileges is required for graphics to work well. This i
      `apptainer shell -B/root --overlay /tmp/overlay.img CONTAINERFILE`
 
 2. Run the required commands. Remember that some configuration files might be under /root rather than under your home directory.
+
+
+***
+
+
