@@ -1,11 +1,11 @@
-** Containers on Ozstar **
+## Containers on Ozstar
 
 Container location on Ozstar: 
 /dagg/public/neuro/containers
 
 Containers can be run using Apptainer.
 
-** Neurocommand **
+## Neurocommand
 
 Startup script for Neurocommand: /dagg/public/neuro/startup_neurocommand.sh
 
