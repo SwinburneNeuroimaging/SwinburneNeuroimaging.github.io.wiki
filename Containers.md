@@ -1,19 +1,41 @@
 ## Containers on Ozstar
 
 Container location on Ozstar: 
-/dagg/public/neuro/containers
+
+> /dagg/public/neuro/containers
+
+NOTES: /dagg/public/neuro is a directory that's accessible to every Ozstar user.
 
 Containers can be run using Apptainer.
 
+To load Apptainer on Ozstar
+
+> module load apptainer
+
+or simply,
+
+> ml apptainer
+
 ## Neurocommand
 
-Startup script for Neurocommand: /dagg/public/neuro/startup_neurocommand.sh
+Startup script for Neurocommand: 
+
+> /dagg/public/neuro/startup_neurocommand.sh
 
 Initialise Neurocommand
 > source /dagg/public/neuro/startup_neurocommand.sh
 
-Load modules, for example. fmriprep
+Load modules, for example, fmriprep
+
+> module load fmriprep
+
+or simply,
+
 > ml fmriprep
+
+Then use tab to prompt for available versions,
+
+
 
 **How to modify an Apptainer container without rebuilding it**
 
