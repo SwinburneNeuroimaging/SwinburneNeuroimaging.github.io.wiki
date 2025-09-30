@@ -35,10 +35,9 @@ or simply,
 
 Then use tab to prompt for available versions,
 
+> fmriprep         fmriprep/23.2.1
 
 And load with version specified
-
-> fmriprep         fmriprep/23.2.1
 
 > ml fmriprep/23.2.1
 
