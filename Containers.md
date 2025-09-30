@@ -36,6 +36,11 @@ or simply,
 Then use tab to prompt for available versions,
 
 
+And load with version specified
+
+> fmriprep         fmriprep/23.2.1
+
+> ml fmriprep/23.2.1
 
 **How to modify an Apptainer container without rebuilding it**
 
