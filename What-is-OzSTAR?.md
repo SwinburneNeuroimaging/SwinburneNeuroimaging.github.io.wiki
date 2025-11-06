@@ -1,5 +1,5 @@
 # What is OzSTAR?
-OzSTAR is Swinburne's Supercomputer - a powerful machine designed to help Australian researchers analyse large amounts of data and run complex calculations that would be impossible on a regular computer or laptop. It's actually made up of two linked supercomputers called 'OzSTAR' and 'Ngarrgu Tindebeek' (NT for short), though most people just call the whole thing "OzSTAR".
+OzSTAR is [Swinburne's Supercomputer](https://supercomputing.swin.edu.au/) - a powerful machine designed to help Australian researchers analyse large amounts of data and run complex calculations that would be impossible on a regular computer or laptop. It's actually made up of two linked supercomputers called 'OzSTAR' and 'Ngarrgu Tindebeek' (NT for short), though most people just call the whole thing "OzSTAR".
 
 ## What makes a computer *'super'*?
 A supercomputer isn't just a faster version of your laptop-it's fundamentally different in how it works.
