@@ -50,7 +50,7 @@ and project folders
 
 An alternative and more user-friendly method to access and download data on OzSTAR is to use [FileZilla](https://filezilla-project.org).
 
-Detailed instructions can be found in the following document.
+Detailed instructions on using FileZilla to access and download data can be found in the following document.
 
 [Navigating Projects Folders on the Supercomputer and Downloading Project Data.pdf](https://github.com/user-attachments/files/25403981/Navigating.Projects.Folders.on.the.Supercomputer.and.Downloading.Project.Data.pdf)
 
