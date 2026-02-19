@@ -1,4 +1,4 @@
-If your study requires supercomputing resources for data analysis, such as running analysis using mne-python, fMRIPrep pipelines, then the following might be helpful 
+To access neuroimaging data (MRI/DICOM, MEG/FIF) or your study requires supercomputing resources for data analysis, such as running analysis using Freesurfer, MRTrix, fMRIPrep, mne-python pipelines, then the following information/instructions might be helpful.
 
 # Data Access and Download using FileZilla
 
