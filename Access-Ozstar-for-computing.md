@@ -1,5 +1,13 @@
 If your study requires supercomputing resources for data analysis, such as running analysis using mne-python, fMRIPrep pipelines, then the following might be helpful 
 
+# Data Access and Download using FileZilla
+
+A user-friendly method to access and download data on OzSTAR is to use [FileZilla](https://filezilla-project.org).
+
+Detailed instructions on using FileZilla to access and download data can be found in the following document (PDF, downloadable).
+
+[Navigating Projects Folders on the Supercomputer and Downloading Project Data.pdf](https://github.com/user-attachments/files/25403981/Navigating.Projects.Folders.on.the.Supercomputer.and.Downloading.Project.Data.pdf)
+
 # Access OzSTAR/NT Via command line  (MacOS, Linux and Windows)
 
 MacOS and Linux both have their build-in applications (Terminal for MacOS, Console for Linux) for command line.
@@ -46,13 +54,7 @@ Once login, you are able to look at your home folder
 and project folders 
 > cd /fred/ozXXX
 
-## Data Access and Download using FileZilla
 
-An alternative and more user-friendly method to access and download data on OzSTAR is to use [FileZilla](https://filezilla-project.org).
-
-Detailed instructions on using FileZilla to access and download data can be found in the following document.
-
-[Navigating Projects Folders on the Supercomputer and Downloading Project Data.pdf](https://github.com/user-attachments/files/25403981/Navigating.Projects.Folders.on.the.Supercomputer.and.Downloading.Project.Data.pdf)
 
 
 
