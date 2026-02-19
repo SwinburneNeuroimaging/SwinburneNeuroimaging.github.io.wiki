@@ -8,7 +8,7 @@ Detailed instructions on using FileZilla to access and download data can be foun
 
 [Navigating Projects Folders on the Supercomputer and Downloading Project Data.pdf](https://github.com/user-attachments/files/25403981/Navigating.Projects.Folders.on.the.Supercomputer.and.Downloading.Project.Data.pdf)
 
-Please follow the document to download and install FileZilla (if you haven't) and access data in project directory (/fred/ozXXX) after login using your OzSTAR username and password (username can be found on [OsSTAR Account Portal](https://supercomputing.swin.edu.au) and password can be reset)
+Please follow the document to download and install FileZilla (if you haven't) and access data in project directory (/fred/ozXXX) after login using your OzSTAR username and password (username can be found on [OsSTAR Account Portal](https://supercomputing.swin.edu.au) and password can be reset on the portal)
 
 # Access OzSTAR/NT Via command line  (MacOS, Linux and Windows)
 
