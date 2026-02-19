@@ -46,6 +46,16 @@ Once login, you are able to look at your home folder
 and project folders 
 > cd /fred/ozXXX
 
+## Access and Download data using FileZilla
+
+An alternative and more user-friendly method to access and download data on OzSTAR is using FileZilla.
+
+Detailed instructions can be found in this document.
+
+[Navigating Projects Folders on the Supercomputer and Downloading Project Data.pdf](https://github.com/user-attachments/files/25403981/Navigating.Projects.Folders.on.the.Supercomputer.and.Downloading.Project.Data.pdf)
+[Navigating Projects Folders on the Supercomputer and Downloading Project Data.pdf](https://github.com/user-attachments/files/25403981/Navigating.Projects.Folders.on.the.Supercomputer.and.Downloading.Project.Data.pdf)
+
+
 ## Submit a computing job to OzSTAR/NT
 To submit and manage your computing jobs, please see the document below.
 
