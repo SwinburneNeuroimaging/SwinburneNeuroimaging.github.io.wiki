@@ -2,7 +2,7 @@ If your study requires supercomputing resources for data analysis, such as runni
 
 # Data Access and Download using FileZilla
 
-A user-friendly method to access and download data on OzSTAR is to use [FileZilla](https://filezilla-project.org).
+A user-friendly way to access and download data on OzSTAR is to use [FileZilla](https://filezilla-project.org).
 
 Detailed instructions on using FileZilla to access and download data can be found in the following document (PDF, downloadable).
 
